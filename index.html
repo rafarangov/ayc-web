@@ -3,481 +3,444 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Asesorías y Consultorías Integrales de Occidente S.A.S. | Auditoría Interna & Gestión de Riesgos</title>
-    <meta name="description" content="Asesorías y Consultorías Integrales de Occidente S.A.S. - Firma especializada en auditoría gerencial, informática, operacional, SAGRILAFT/SARLAFT, ISO 9001 y control interno.">
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        navy: { 800: '#0F172A', 900: '#020617' },
-                        emerald: { 500: '#10B981', 600: '#059669' }
-                    },
-                    fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] }
-                }
-            }
+    <title>AyC S.A.S. | Auditoría Interna, Oficial de Cumplimiento Remoto y Gestión de Riesgos</title>
+    <meta name="description" content="Asesorías y Consultorías Integrales de Occidente S.A.S. - Especialistas en Oficial de Cumplimiento Remoto (SAGRILAFT, SARLAFT, SICOF, PTEE), Auditoría Interna, Control Interno e ISO 9001 en Cali y toda Colombia.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230F172A'/%3E%3Cpath d='M50 12 L84 28 V55 C84 76 50 90 50 90 C50 90 16 76 16 55 V28 Z' fill='none' stroke='%2310B981' stroke-width='5'/%3E%3Ctext x='50' y='60' font-family='sans-serif' font-weight='800' font-size='26' text-anchor='middle' fill='%23FFFFFF'%3EAyC%3C/text%3E%3C/svg%3E">
+    <style>
+        :root {
+            --navy: #0F172A;
+            --navy-light: #1E293B;
+            --slate: #334155;
+            --slate-muted: #64748B;
+            --emerald: #10B981;
+            --emerald-dark: #059669;
+            --emerald-soft: #ECFDF5;
+            --sky: #0284C7;
+            --sky-soft: #E0F2FE;
+            --bg-light: #F8FAFC;
+            --border: #E2E8F0;
+            --white: #FFFFFF;
         }
-    </script>
-</head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased">
 
-    <!-- Navegación Superior -->
-    <nav class="fixed top-0 w-full bg-navy-800/98 backdrop-blur-md text-white z-50 border-b border-slate-800 shadow-2xl">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-24 flex justify-between items-center">
-            
-            <!-- Logo Opción 1: Escudo Geométrico en Español -->
-            <a href="#" class="flex items-center gap-3 group">
-                <svg viewBox="0 0 380 95" class="h-12 w-auto" xmlns="http://www.w3.org/2000/svg">
-                    <!-- Escudo Geométrico -->
-                    <g transform="translate(5, 2)">
-                        <path d="M38 0 L76 18 V48 C76 72 38 92 38 92 C38 92 0 72 0 48 V18 Z" fill="#0F172A" stroke="#10B981" stroke-width="3.5" stroke-linejoin="round"/>
-                        <path d="M38 8 L68 22 V46 C68 65 38 82 38 82 C38 82 8 65 8 46 V22 Z" fill="none" stroke="#0284C7" stroke-width="1.5" opacity="0.5"/>
-                        <text x="38" y="54" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="25" text-anchor="middle" fill="#FFFFFF" letter-spacing="-0.5">AyC</text>
-                    </g>
-                    <!-- Tipografía Corporativa Completa en Español -->
-                    <g transform="translate(90, 16)">
-                        <text x="0" y="18" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="16" fill="#FFFFFF">Asesorías y Consultorías</text>
-                        <text x="0" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="14" fill="#10B981">Integrales de Occidente S.A.S.</text>
-                        <text x="0" y="54" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="9" fill="#94A3B8" letter-spacing="1.2">AUDITORÍA • RIESGOS • CUMPLIMIENTO</text>
-                    </g>
-                </svg>
-            </a>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-            <!-- Menú de Navegación -->
-            <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-300">
-                <a href="#inicio" class="hover:text-emerald-400 transition">Inicio</a>
-                <a href="#servicios" class="hover:text-emerald-400 transition">Servicios</a>
-                <a href="#metodologia" class="hover:text-emerald-400 transition">Metodología</a>
-                <a href="#nosotros" class="hover:text-emerald-400 transition">Equipo Directivo</a>
-                <a href="#contacto" class="hover:text-emerald-400 transition">Contacto</a>
-                <a href="https://wa.me/573187160229" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-navy-800 font-bold px-5 py-2.5 rounded-xl transition shadow-lg shadow-emerald-500/20 flex items-center gap-2">
-                    <i class="fab fa-whatsapp text-lg"></i>
-                    Consulta WhatsApp
-                </a>
-            </div>
-        </div>
-    </nav>
+        body {
+            font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+            color: var(--slate);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
 
-    <!-- Hero Section -->
-    <section id="inicio" class="relative pt-36 pb-24 lg:pt-48 lg:pb-36 bg-navy-800 text-white overflow-hidden">
-        <div class="absolute inset-0 z-0 opacity-20 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1800&q=80');"></div>
-        <div class="absolute inset-0 bg-gradient-to-r from-navy-900 via-navy-800/95 to-navy-900/90 z-0"></div>
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
 
-        <div class="max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-12 gap-12 items-center">
-            
-            <div class="lg:col-span-7 space-y-6">
-                <div class="inline-flex items-center gap-2.5 bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs px-4 py-2 rounded-full font-bold tracking-wide">
-                    <i class="fas fa-shield-halved"></i>
-                    Firma Especializada en Auditoría y Control
-                </div>
-                
-                <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight">
-                    Asesorías y Consultorías Integrales de Occidente S.A.S.
-                </h1>
-                
-                <p class="text-slate-300 text-base sm:text-lg font-light leading-relaxed">
-                    Protegemos y optimizamos el valor de su compañía mediante soluciones rigurosas de <strong class="text-emerald-400 font-semibold">auditoría interna, gerencial, informática y gestión de riesgos SARLAFT / SAGRILAFT</strong>.
-                </p>
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
 
-                <div class="flex flex-col sm:flex-row gap-4 pt-4">
-                    <a href="#contacto" class="bg-emerald-500 hover:bg-emerald-400 text-navy-800 font-bold px-8 py-4 rounded-xl text-center transition shadow-xl shadow-emerald-500/25">
-                        Solicitar Diagnóstico Institucional
-                    </a>
-                    <a href="#servicios" class="border border-slate-700 hover:bg-slate-800/80 text-slate-200 font-semibold px-8 py-4 rounded-xl text-center transition flex items-center justify-center gap-2">
-                        <span>Explorar Servicios</span>
-                        <i class="fas fa-arrow-down text-xs"></i>
-                    </a>
-                </div>
-            </div>
+        /* Navbar */
+        header {
+            background-color: rgba(15, 23, 42, 0.97);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
 
-            <!-- Tarjeta de Respaldo Técnico -->
-            <div class="lg:col-span-5">
-                <div class="relative bg-slate-900/90 p-4 rounded-2xl border border-slate-700 shadow-2xl backdrop-blur-md">
-                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80" alt="Comité de Auditoría e Inspección Interna" class="w-full h-56 sm:h-64 object-cover rounded-xl mb-4 shadow-md">
-                    <div class="p-2 space-y-3">
-                        <div class="flex items-center justify-between border-b border-slate-800 pb-2">
-                            <span class="text-xs text-emerald-400 font-bold uppercase tracking-wider">Acreditaciones & Estándares</span>
-                            <i class="fas fa-check-double text-emerald-400"></i>
-                        </div>
-                        <div class="grid grid-cols-2 gap-3 text-xs text-slate-300">
-                            <div class="flex items-center gap-2">
-                                <i class="fas fa-award text-emerald-400"></i>
-                                <span>Certificación FIU AMLCA</span>
-                            </div>
-                            <div class="flex items-center gap-2">
-                                <i class="fas fa-certificate text-emerald-400"></i>
-                                <span>Auditor Líder IRCA</span>
-                            </div>
-                            <div class="flex items-center gap-2">
-                                <i class="fas fa-file-contract text-emerald-400"></i>
-                                <span>Norma ISO 9001</span>
-                            </div>
-                            <div class="flex items-center gap-2">
-                                <i class="fas fa-balance-scale text-emerald-400"></i>
-                                <span>SAGRILAFT & SARLAFT</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 76px;
+            gap: 16px;
+        }
 
-        </div>
-    </section>
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
 
-    <!-- Barra de Cifras -->
-    <section class="bg-navy-900 border-y border-slate-800 py-8">
-        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
-            <div>
-                <span class="block text-2xl md:text-3xl font-extrabold text-emerald-400">+5 Años</span>
-                <span class="text-xs text-slate-400 font-medium">Trayectoria Corporativa en Auditoría</span>
-            </div>
-            <div>
-                <span class="block text-2xl md:text-3xl font-extrabold text-emerald-400">100%</span>
-                <span class="text-xs text-slate-400 font-medium">Alineación Normativa & Legal</span>
-            </div>
-            <div>
-                <span class="block text-2xl md:text-3xl font-extrabold text-emerald-400">3 Ejes</span>
-                <span class="text-xs text-slate-400 font-medium">Gerencial, Informático y Riesgos</span>
-            </div>
-            <div>
-                <span class="block text-2xl md:text-3xl font-extrabold text-emerald-400">Cali - Valle</span>
-                <span class="text-xs text-slate-400 font-medium">Cobertura Regional y Nacional</span>
-            </div>
-        </div>
-    </section>
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+        }
 
-    <!-- Módulo de Portafolio de Servicios -->
-    <section id="servicios" class="py-24 bg-slate-50">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
-                <h2 class="text-xs font-extrabold text-emerald-600 uppercase tracking-widest">Servicios Profesionales</h2>
-                <h3 class="text-3xl md:text-4xl font-bold text-navy-800">
-                    Portafolio Especializado de Asesorías y Consultorías Integrales de Occidente S.A.S.
-                </h3>
-                <p class="text-slate-600 text-sm">
-                    Acompañamiento técnico de alto nivel para blindar sus operaciones, garantizar el cumplimiento normativo y fortalecer el sistema de control interno.
-                </p>
-            </div>
+        .brand-title {
+            color: var(--white);
+            font-weight: 800;
+            font-size: 1rem;
+            line-height: 1.2;
+        }
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                
-                <!-- Servicio 1 -->
-                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-xl transition group">
-                    <div class="h-48 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Auditoría Gerencial e Informática" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <div class="absolute inset-0 bg-navy-900/30"></div>
-                        <span class="absolute top-4 left-4 bg-navy-800/90 text-emerald-400 text-xs px-3 py-1 rounded-md font-bold">Eje Principal</span>
-                    </div>
-                    <div class="p-6 space-y-3">
-                        <h4 class="text-xl font-bold text-navy-800">Auditoría Gerencial, Informática y Operacional</h4>
-                        <p class="text-slate-600 text-xs leading-relaxed">
-                            Evaluación objetiva de los procesos administrativos, infraestructura de sistemas y controles operacionales para detectar vulnerabilidades y mejorar la eficiencia institucional.
-                        </p>
-                    </div>
-                </div>
+        .brand-sub {
+            color: var(--emerald);
+            font-weight: 700;
+            font-size: 0.8rem;
+        }
 
-                <!-- Servicio 2 -->
-                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-xl transition group">
-                    <div class="h-48 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80" alt="Sistemas de Gestión de Riesgo" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <div class="absolute inset-0 bg-navy-900/30"></div>
-                        <span class="absolute top-4 left-4 bg-navy-800/90 text-emerald-400 text-xs px-3 py-1 rounded-md font-bold">Cumplimiento</span>
-                    </div>
-                    <div class="p-6 space-y-3">
-                        <h4 class="text-xl font-bold text-navy-800">Sistemas de Riesgos (SARLAFT / SAGRILAFT)</h4>
-                        <p class="text-slate-600 text-xs leading-relaxed">
-                            Diseño, implementación, auditoría y seguimiento preventivo de los sistemas SARLAFT, SAGRILAFT, SIPLAFT, SIPLA y SARO en cumplimiento estricto de los entes de control.
-                        </p>
-                    </div>
-                </div>
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            list-style: none;
+        }
 
-                <!-- Servicio 3 -->
-                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-xl transition group">
-                    <div class="h-48 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80" alt="Diagnóstico del SCI y Papeles de Trabajo" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <div class="absolute inset-0 bg-navy-900/30"></div>
-                        <span class="absolute top-4 left-4 bg-navy-800/90 text-emerald-400 text-xs px-3 py-1 rounded-md font-bold">Control Interno</span>
-                    </div>
-                    <div class="p-6 space-y-3">
-                        <h4 class="text-xl font-bold text-navy-800">Diagnóstico del SCI y Procedimientos</h4>
-                        <p class="text-slate-600 text-xs leading-relaxed">
-                            Evaluación exhaustiva del Sistema de Control Interno, revisión de papeles de trabajo, elaboración de manuales de procedimiento y definición de planes de mejoramiento.
-                        </p>
-                    </div>
-                </div>
+        .nav-links a {
+            color: #CBD5E1;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
 
-                <!-- Servicio 4 -->
-                <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-xl transition space-y-3">
-                    <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center text-xl font-bold">
-                        <i class="fas fa-certificate"></i>
-                    </div>
-                    <h4 class="text-lg font-bold text-navy-800">Sistemas de Gestión de Calidad ISO 9001</h4>
-                    <p class="text-slate-600 text-xs leading-relaxed">
-                        Diseño, estructuración e implementación de procesos de calidad bajo los estándares internacionales de la norma ISO 9001.
-                    </p>
-                </div>
+        .nav-links a:hover {
+            color: var(--emerald);
+        }
 
-                <!-- Servicio 5 -->
-                <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-xl transition space-y-3">
-                    <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center text-xl font-bold">
-                        <i class="fas fa-user-shield"></i>
-                    </div>
-                    <h4 class="text-lg font-bold text-navy-800">Cumplimiento Ley de Protección de Datos</h4>
-                    <p class="text-slate-600 text-xs leading-relaxed">
-                        Asesoría técnica y legal para asegurar que el tratamiento de datos personales en su empresa cumpla rigurosamente con la legislación vigente.
-                    </p>
-                </div>
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background-color: var(--emerald);
+            color: var(--navy);
+            font-weight: 700;
+            font-size: 0.92rem;
+            padding: 11px 20px;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            border: none;
+            cursor: pointer;
+        }
 
-                <!-- Servicio 6 -->
-                <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-xl transition space-y-3">
-                    <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center text-xl font-bold">
-                        <i class="fas fa-scale-balanced"></i>
-                    </div>
-                    <h4 class="text-lg font-bold text-navy-800">Programas de Ética y Anticorrupción</h4>
-                    <p class="text-slate-600 text-xs leading-relaxed">
-                        Formulación, divulgación y monitoreo de políticas corporativas de anticorrupción, transparencia e integridad en los negocios.
-                    </p>
-                </div>
+        .btn-primary:hover {
+            background-color: #34D399;
+            transform: translateY(-1px);
+        }
 
-            </div>
-        </div>
-    </section>
+        .btn-outline {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background-color: transparent;
+            color: var(--white);
+            font-weight: 600;
+            font-size: 0.92rem;
+            padding: 11px 20px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            transition: all 0.2s ease;
+        }
 
-    <!-- Sección de Metodología -->
-    <section id="metodologia" class="py-20 bg-white border-t border-slate-200">
-        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
-            <div class="space-y-6">
-                <span class="text-xs font-extrabold text-emerald-600 uppercase tracking-widest">Enfoque de Trabajo</span>
-                <h3 class="text-3xl font-bold text-navy-800">Planeación, Organización y Seguimiento Continuo</h3>
-                <p class="text-slate-600 text-sm leading-relaxed">
-                    En **Asesorías y Consultorías Integrales de Occidente S.A.S.** combinamos el conocimiento técnico avanzado en auditoría con un enfoque práctico adaptado a las necesidades reales de cada empresa.
-                </p>
-                
-                <div class="space-y-4">
-                    <div class="flex items-start gap-3">
-                        <div class="w-8 h-8 bg-emerald-100 text-emerald-700 rounded-lg flex items-center justify-center font-bold text-sm shrink-0">1</div>
-                        <div>
-                            <strong class="block text-navy-800 text-sm">Diagnóstico Inicial de Riesgos</strong>
-                            <p class="text-slate-500 text-xs">Identificación de brechas de control, fallas en sistemas y riesgos normativos.</p>
-                        </div>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <div class="w-8 h-8 bg-emerald-100 text-emerald-700 rounded-lg flex items-center justify-center font-bold text-sm shrink-0">2</div>
-                        <div>
-                            <strong class="block text-navy-800 text-sm">Plan de Acción y Ejecución</strong>
-                            <p class="text-slate-500 text-xs">Diseño e implementación de políticas, manuales de procedimiento y controles internos.</p>
-                        </div>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <div class="w-8 h-8 bg-emerald-100 text-emerald-700 rounded-lg flex items-center justify-center font-bold text-sm shrink-0">3</div>
-                        <div>
-                            <strong class="block text-navy-800 text-sm">Evaluación y Seguimiento Preventivo</strong>
-                            <p class="text-slate-500 text-xs">Informes gerenciales detallados con niveles de cumplimiento y recomendaciones.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        .btn-outline:hover {
+            border-color: var(--emerald);
+            color: var(--emerald);
+        }
 
-            <div>
-                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1000&q=80" alt="Reunión de Consultoría de Asesorías y Consultorías Integrales de Occidente S.A.S." class="rounded-2xl shadow-2xl border border-slate-200">
-            </div>
-        </div>
-    </section>
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 65%, #0F292E 100%);
+            color: var(--white);
+            padding: 84px 0 76px;
+            border-bottom: 4px solid var(--emerald);
+        }
 
-    <!-- Equipo Directivo / Socios -->
-    <section id="nosotros" class="py-24 bg-slate-50 border-t border-slate-200">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
-                <h2 class="text-xs font-extrabold text-emerald-600 uppercase tracking-widest">Talento Humano</h2>
-                <h3 class="text-3xl md:text-4xl font-bold text-navy-800">
-                    Equipo Directivo de Asesorías y Consultorías Integrales de Occidente S.A.S.
-                </h3>
-                <p class="text-slate-600 text-sm">
-                    Nuestra firma reúne profesionales multidisciplinarios con amplia trayectoria en los sectores bancario, industrial y de consultoría privada.
-                </p>
-            </div>
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 48px;
+            align-items: center;
+        }
 
-            <div class="grid md:grid-cols-3 gap-8">
-                
-                <!-- Guillermo de Jesús Álvarez Díaz -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm text-center space-y-4 hover:shadow-lg transition">
-                    <div class="w-20 h-20 bg-navy-800 text-emerald-400 rounded-2xl flex items-center justify-center text-2xl font-black mx-auto border-2 border-emerald-500 shadow-md">
-                        GA
-                    </div>
-                    <div>
-                        <h4 class="text-lg font-bold text-navy-800">Guillermo de Jesús Álvarez Díaz</h4>
-                        <p class="text-xs font-semibold text-emerald-600">Administrador de Empresas • Especialista en Auditoría Interna</p>
-                    </div>
-                    <div class="text-slate-600 text-xs leading-relaxed space-y-2 text-left bg-slate-50 p-4 rounded-xl border border-slate-100">
-                        <p>• Universidad del Valle.</p>
-                        <p>• Especialista en Gerencia de Auditoría Interna (Univ. Santiago de Cali).</p>
-                        <p>• Certificación FIU en Anti-Money Laundering Certified Associate.</p>
-                        <p>• Certificado por ICONTEC como Auditor Líder IRCA.</p>
-                    </div>
-                </div>
+        .hero-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: rgba(16, 185, 129, 0.14);
+            color: var(--emerald);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
 
-                <!-- Rafael Antonio Arango Victoria -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm text-center space-y-4 hover:shadow-lg transition">
-                    <div class="w-20 h-20 bg-navy-800 text-emerald-400 rounded-2xl flex items-center justify-center text-2xl font-black mx-auto border-2 border-emerald-500 shadow-md">
-                        RA
-                    </div>
-                    <div>
-                        <h4 class="text-lg font-bold text-navy-800">Rafael Antonio Arango Victoria</h4>
-                        <p class="text-xs font-semibold text-emerald-600">Ingeniero de Sistemas • Especialista en Auditoría Interna</p>
-                    </div>
-                    <div class="text-slate-600 text-xs leading-relaxed space-y-2 text-left bg-slate-50 p-4 rounded-xl border border-slate-100">
-                        <p>• Institución Universitaria Antonio José Camacho.</p>
-                        <p>• Tecnólogo en Sistemas de Información (Univ. del Valle).</p>
-                        <p>• Tecnólogo en Redes de Computadores (SENA).</p>
-                        <p>• Especialista en Gerencia de Auditoría Interna (Univ. Santiago de Cali).</p>
-                        <p>• Experiencia en logística, proyectos y sector bancario.</p>
-                    </div>
-                </div>
+        .hero h1 {
+            font-size: 2.6rem;
+            line-height: 1.18;
+            font-weight: 800;
+            margin-bottom: 18px;
+            letter-spacing: -0.5px;
+        }
 
-                <!-- Eddie Eric Posada Herrera -->
-                <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm text-center space-y-4 hover:shadow-lg transition">
-                    <div class="w-20 h-20 bg-navy-800 text-emerald-400 rounded-2xl flex items-center justify-center text-2xl font-black mx-auto border-2 border-emerald-500 shadow-md">
-                        EP
-                    </div>
-                    <div>
-                        <h4 class="text-lg font-bold text-navy-800">Eddie Eric Posada Herrera</h4>
-                        <p class="text-xs font-semibold text-emerald-600">Ingeniero Industrial • Especialista en Auditoría Interna</p>
-                    </div>
-                    <div class="text-slate-600 text-xs leading-relaxed space-y-2 text-left bg-slate-50 p-4 rounded-xl border border-slate-100">
-                        <p>• Institución Politécnico Grancolombiano.</p>
-                        <p>• Tecnólogo en Gestión de Producción Industrial (SENA).</p>
-                        <p>• Especialista en Gerencia de Auditoría Interna (Univ. Santiago de Cali).</p>
-                        <p>• Experiencia en sistemas de gestión de calidad, datos y análisis de riesgos.</p>
-                    </div>
-                </div>
+        .hero h1 span {
+            color: var(--emerald);
+        }
 
-            </div>
-        </div>
-    </section>
+        .hero p {
+            color: #CBD5E1;
+            font-size: 1.05rem;
+            margin-bottom: 28px;
+            max-width: 640px;
+        }
 
-    <!-- Sección de Contacto -->
-    <section id="contacto" class="py-24 bg-navy-800 text-white relative">
-        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12">
-            
-            <div class="lg:col-span-6 space-y-6">
-                <span class="text-xs font-extrabold text-emerald-400 uppercase tracking-widest">Canales Oficiales</span>
-                <h2 class="text-3xl font-bold text-white">
-                    Contáctenos – Asesorías y Consultorías Integrales de Occidente S.A.S.
-                </h2>
-                <p class="text-slate-300 text-sm font-light leading-relaxed">
-                    Atendemos consultas corporativas en Cali, el Valle del Cauca y todo el territorio colombiano. Escríbanos para agendar una reunión presencial o virtual.
-                </p>
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 28px;
+        }
 
-                <div class="space-y-4 pt-2">
-                    <div class="flex items-center gap-4 bg-slate-900/60 p-4 rounded-xl border border-slate-700/60">
-                        <div class="w-10 h-10 bg-emerald-500/20 text-emerald-400 rounded-lg flex items-center justify-center shrink-0">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div>
-                            <span class="block text-xs text-slate-400">Correo Electrónico Institucional</span>
-                            <a href="mailto:ayc.integralesdeoccidente@gmail.com" class="text-sm font-semibold hover:text-emerald-400 transition">ayc.integralesdeoccidente@gmail.com</a>
-                        </div>
-                    </div>
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 0.85rem;
+            color: #94A3B8;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 18px;
+        }
 
-                    <div class="flex items-center gap-4 bg-slate-900/60 p-4 rounded-xl border border-slate-700/60">
-                        <div class="w-10 h-10 bg-emerald-500/20 text-emerald-400 rounded-lg flex items-center justify-center shrink-0">
-                            <i class="fas fa-phone-alt"></i>
-                        </div>
-                        <div>
-                            <span class="block text-xs text-slate-400">Líneas Móviles & WhatsApp</span>
-                            <p class="text-sm font-semibold">318 716 0229 / 318 730 8815 / 300 721 2874</p>
-                        </div>
-                    </div>
+        .hero-meta strong {
+            color: var(--white);
+        }
 
-                    <div class="flex items-center gap-4 bg-slate-900/60 p-4 rounded-xl border border-slate-700/60">
-                        <div class="w-10 h-10 bg-emerald-500/20 text-emerald-400 rounded-lg flex items-center justify-center shrink-0">
-                            <i class="fas fa-location-dot"></i>
-                        </div>
-                        <div>
-                            <span class="block text-xs text-slate-400">Sede Principal</span>
-                            <p class="text-sm font-semibold">Cali – Valle del Cauca, Colombia</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        .hero-card {
+            background-color: rgba(15, 23, 42, 0.75);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+        }
 
-            <!-- Formulario Corporativo Directo -->
-            <div class="lg:col-span-6 bg-slate-900 p-8 rounded-2xl border border-slate-700 shadow-2xl">
-                <h3 class="text-lg font-bold text-white mb-4 border-b border-slate-800 pb-3">Enviar Solicitud de Información</h3>
-                <form class="space-y-4" onsubmit="event.preventDefault(); alert('Gracias por comunicarse con Asesorías y Consultorías Integrales de Occidente S.A.S. Su mensaje ha sido registrado exitosamente.');">
-                    <div>
-                        <label class="block text-xs text-slate-300 mb-1">Nombre Completo</label>
-                        <input type="text" required placeholder="Ej. Carlos Mendoza" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-emerald-500">
-                    </div>
-                    <div class="grid grid-cols-2 gap-4">
-                        <div>
-                            <label class="block text-xs text-slate-300 mb-1">Empresa / Entidad</label>
-                            <input type="text" placeholder="Nombre de su organización" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-emerald-500">
-                        </div>
-                        <div>
-                            <label class="block text-xs text-slate-300 mb-1">Teléfono de Contacto</label>
-                            <input type="tel" required placeholder="300 000 0000" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-emerald-500">
-                        </div>
-                    </div>
-                    <div>
-                        <label class="block text-xs text-slate-300 mb-1">Correo Electrónico Corporativo</label>
-                        <input type="email" required placeholder="correo@empresa.com" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-emerald-500">
-                    </div>
-                    <div>
-                        <label class="block text-xs text-slate-300 mb-1">Servicio de Interés</label>
-                        <select class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-emerald-500">
-                            <option>Auditoría Gerencial e Informática</option>
-                            <option>Implementación / Auditoría SARLAFT - SAGRILAFT</option>
-                            <option>Diagnóstico del Sistema de Control Interno (SCI)</option>
-                            <option>Sistemas de Gestión ISO 9001</option>
-                            <option>Cumplimiento Protección de Datos</option>
-                            <option>Programas Anticorrupción</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label class="block text-xs text-slate-300 mb-1">Detalle de la Consulta</label>
-                        <textarea rows="3" required placeholder="Escriba aquí los detalles de su requerimiento..." class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-emerald-500"></textarea>
-                    </div>
-                    <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-400 text-navy-800 font-bold py-3.5 rounded-lg transition shadow-lg shadow-emerald-500/20">
-                        Enviar Consulta a Asesorías y Consultorías Integrales de Occidente S.A.S.
-                    </button>
-                </form>
-            </div>
+        .hero-card-badge {
+            display: inline-block;
+            background-color: var(--emerald);
+            color: var(--navy);
+            font-size: 0.75rem;
+            font-weight: 800;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
 
-        </div>
-    </section>
+        .hero-card h3 {
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: var(--white);
+        }
 
-    <!-- Pie de Página -->
-    <footer class="bg-navy-900 py-10 text-center text-xs text-slate-400 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-6 space-y-4">
-            <div class="flex justify-center">
-                <svg viewBox="0 0 380 95" class="h-10 w-auto" xmlns="http://www.w3.org/2000/svg">
-                    <g transform="translate(5, 2)">
-                        <path d="M38 0 L76 18 V48 C76 72 38 92 38 92 C38 92 0 72 0 48 V18 Z" fill="#0F172A" stroke="#10B981" stroke-width="3.5" stroke-linejoin="round"/>
-                        <text x="38" y="54" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="25" text-anchor="middle" fill="#FFFFFF">AyC</text>
-                    </g>
-                    <g transform="translate(90, 16)">
-                        <text x="0" y="18" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="16" fill="#FFFFFF">Asesorías y Consultorías</text>
-                        <text x="0" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="14" fill="#10B981">Integrales de Occidente S.A.S.</text>
-                        <text x="0" y="54" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="9" fill="#94A3B8" letter-spacing="1.2">AUDITORÍA • RIESGOS • CUMPLIMIENTO</text>
-                    </g>
-                </svg>
-            </div>
-            <p class="font-semibold text-slate-200">NIT: 901420476-2 | Cali - Valle del Cauca, Colombia</p>
-            <p class="text-slate-500">Servicios de Auditoría Gerencial, Informática, Administración de Riesgo, ISO 9001 y Control Interno.</p>
-        </div>
-    </footer>
+        .hero-card p {
+            font-size: 0.9rem;
+            color: #CBD5E1;
+            margin-bottom: 16px;
+        }
 
-    <!-- Botón Flotante de WhatsApp -->
-    <a href="https://wa.me/573187160229" target="_blank" title="Contactar por WhatsApp" class="fixed bottom-6 right-6 bg-emerald-500 hover:bg-emerald-400 text-navy-800 w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-2xl z-50 transition transform hover:scale-110">
-        <i class="fab fa-whatsapp"></i>
-    </a>
+        .norm-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
 
-</body>
-</html>
+        .norm-tag {
+            background-color: rgba(2, 132, 199, 0.2);
+            border: 1px solid rgba(56, 189, 248, 0.4);
+            color: #7DD3FC;
+            font-weight: 700;
+            font-size: 0.82rem;
+            padding: 5px 12px;
+            border-radius: 6px;
+        }
+
+        /* Section Common */
+        section {
+            padding: 72px 0;
+        }
+
+        .section-alt {
+            background-color: var(--bg-light);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 780px;
+            margin: 0 auto 48px;
+        }
+
+        .section-kicker {
+            display: inline-block;
+            color: var(--emerald-dark);
+            background-color: var(--emerald-soft);
+            font-weight: 800;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 5px 14px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            color: var(--navy);
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: -0.3px;
+        }
+
+        .section-header p {
+            color: var(--slate-muted);
+            font-size: 1rem;
+        }
+
+        /* Featured Remote Compliance Officer Section */
+        .compliance-banner {
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            color: var(--white);
+            border-radius: 18px;
+            padding: 36px;
+            margin-bottom: 36px;
+            border-left: 6px solid var(--emerald);
+            display: grid;
+            grid-template-columns: 1.4fr 0.6fr;
+            gap: 32px;
+            align-items: center;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+        }
+
+        .compliance-banner h3 {
+            font-size: 1.55rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            color: var(--white);
+        }
+
+        .compliance-banner h3 span {
+            color: var(--emerald);
+        }
+
+        .compliance-banner p {
+            color: #CBD5E1;
+            font-size: 0.96rem;
+            margin-bottom: 16px;
+        }
+
+        .systems-strip {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .system-chip {
+            background-color: rgba(16, 185, 129, 0.16);
+            border: 1px solid var(--emerald);
+            color: var(--emerald);
+            font-weight: 800;
+            font-size: 0.88rem;
+            padding: 6px 14px;
+            border-radius: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .direct-call-box {
+            background-color: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 14px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .direct-call-label {
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #94A3B8;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .direct-call-number {
+            font-size: 1.65rem;
+            font-weight: 800;
+            color: var(--emerald);
+            margin-bottom: 14px;
+            display: block;
+        }
+
+        .six-pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .pillar-card {
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--emerald);
+            border-radius: 12px;
+            padding: 24px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+        }
+
+        .pillar-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            background-color: var(--navy);
+            color: var(--emerald);
+            font-weight: 800;
+            font-size: 0.9rem;
+            border-radius: 8px;
+            margin-bottom: 14px;
+        }
+
+        .pillar-card h4 {
+            font-size: 1.05rem;
+            color: var(--navy);
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .pillar-card p {
+            font-size: 0.9rem;
+            color: var(--slate-muted);
+        }
+
+        /* Value Proposition */
+        .value-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-top: 32px;
+        }
+
+        .value-card {
+            background-color: var(--white);
