@@ -444,3 +444,927 @@
 
         .value-card {
             background-color: var(--white);
+            border: 1px solid var(--border);
+            border-left: 5px solid var(--navy);
+            border-radius: 12px;
+            padding: 26px;
+        }
+
+        .value-card.accent {
+            border-left-color: var(--emerald);
+        }
+
+        .value-card h3 {
+            font-size: 1.15rem;
+            color: var(--navy);
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .value-card p {
+            font-size: 0.94rem;
+            color: var(--slate);
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .service-card {
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 28px rgba(15, 23, 42, 0.08);
+        }
+
+        .service-top {
+            background-color: var(--navy);
+            color: var(--white);
+            padding: 18px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .service-top h3 {
+            font-size: 1.02rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .badge {
+            background-color: var(--emerald);
+            color: var(--navy);
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 4px 8px;
+            border-radius: 5px;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        .service-visual {
+            width: 100%;
+            height: 148px;
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            border-bottom: 1px solid var(--border);
+            overflow: hidden;
+        }
+
+        .service-visual svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        .service-body {
+            padding: 22px 20px;
+            flex: 1;
+        }
+
+        .service-body p {
+            font-size: 0.9rem;
+            color: var(--slate-muted);
+            margin-bottom: 14px;
+        }
+
+        .service-body ul {
+            padding-left: 18px;
+            font-size: 0.88rem;
+            color: var(--slate);
+        }
+
+        .service-body li {
+            margin-bottom: 6px;
+        }
+
+        /* Methodology */
+        .method-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .method-card {
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px 20px;
+            position: relative;
+        }
+
+        .method-step {
+            display: inline-block;
+            background-color: var(--emerald);
+            color: var(--navy);
+            font-weight: 800;
+            font-size: 0.85rem;
+            padding: 4px 12px;
+            border-radius: 6px;
+            margin-bottom: 14px;
+        }
+
+        .method-card h3 {
+            font-size: 1.05rem;
+            color: var(--navy);
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .method-card p {
+            font-size: 0.88rem;
+            color: var(--slate-muted);
+        }
+
+        /* Team */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .team-card {
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--navy);
+            border-radius: 14px;
+            padding: 26px 22px;
+        }
+
+        .team-card h3 {
+            font-size: 1.12rem;
+            color: var(--navy);
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .team-role {
+            color: var(--emerald-dark);
+            font-weight: 700;
+            font-size: 0.86rem;
+            margin-bottom: 14px;
+        }
+
+        .team-card ul {
+            padding-left: 18px;
+            font-size: 0.88rem;
+            color: var(--slate);
+        }
+
+        .team-card li {
+            margin-bottom: 6px;
+        }
+
+        /* Contact & Footer */
+        .contact-section {
+            background-color: var(--navy);
+            color: var(--white);
+            padding: 72px 0 48px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .contact-info h2 {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 14px;
+            color: var(--white);
+        }
+
+        .contact-info h2 span {
+            color: var(--emerald);
+        }
+
+        .contact-info p {
+            color: #CBD5E1;
+            margin-bottom: 24px;
+            font-size: 0.96rem;
+        }
+
+        .contact-list {
+            display: grid;
+            gap: 14px;
+        }
+
+        .contact-item {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 14px 18px;
+            font-size: 0.92rem;
+        }
+
+        .contact-item strong {
+            color: var(--emerald);
+            display: block;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 2px;
+        }
+
+        .contact-form-card {
+            background-color: var(--navy-light);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 16px;
+            padding: 28px;
+        }
+
+        .contact-form-card h3 {
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+            color: var(--white);
+        }
+
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.84rem;
+            font-weight: 600;
+            color: #CBD5E1;
+            margin-bottom: 6px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 11px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            background-color: var(--navy);
+            color: var(--white);
+            font-family: inherit;
+            font-size: 0.92rem;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--emerald);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 48px;
+            padding-top: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 16px;
+            font-size: 0.84rem;
+            color: #94A3B8;
+        }
+
+        @media (max-width: 992px) {
+            .hero-grid,
+            .compliance-banner,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .six-pillars-grid,
+            .services-grid,
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .method-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .six-pillars-grid,
+            .services-grid,
+            .team-grid,
+            .method-grid,
+            .value-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header>
+        <div class="container nav-inner">
+            <a href="#inicio" class="brand">
+                <svg viewBox="0 0 76 92" width="38" height="46" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M38 0 L76 18 V48 C76 72 38 92 38 92 C38 92 0 72 0 48 V18 Z" fill="#0F172A" stroke="#10B981" stroke-width="4" stroke-linejoin="round"/>
+                    <path d="M38 8 L68 22 V46 C68 65 38 82 38 82 C38 82 8 65 8 46 V22 Z" fill="none" stroke="#0284C7" stroke-width="1.8" opacity="0.6"/>
+                    <text x="38" y="54" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="24" text-anchor="middle" fill="#FFFFFF">AyC</text>
+                </svg>
+                <div class="brand-text">
+                    <span class="brand-title">Asesorías y Consultorías</span>
+                    <span class="brand-sub">Integrales de Occidente S.A.S.</span>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#oficial-cumplimiento">Oficial de Cumplimiento</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#metodologia">Metodología</a></li>
+                <li><a href="#equipo">Equipo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+            <a href="https://wa.me/573118250105?text=Hola%20AyC%20S.A.S.,%20deseo%20informaci%C3%B3n%20sobre%20el%20servicio%20de%20Oficial%20de%20Cumplimiento%20Remoto%20y%20consultor%C3%ADa." target="_blank" rel="noopener" class="btn-primary">
+                Contáctanos
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="hero-pill">Auditoría • Riesgos • Cumplimiento Normativo</div>
+                <h1>Protegemos tu organización con <span>rigor técnico, control interno y cumplimiento</span></h1>
+                <p>
+                    Acompañamos a empresas públicas y privadas en Colombia mediante servicios especializados de <strong>Oficial de Cumplimiento Remoto</strong>, auditoría interna gerencial e informática, gestión de riesgos LA/FT/FPADM y sistemas de calidad ISO 9001.
+                </p>
+                <div class="hero-actions">
+                    <a href="#oficial-cumplimiento" class="btn-primary">Oficial de Cumplimiento Remoto</a>
+                    <a href="#servicios" class="btn-outline">Ver Portafolio Completo</a>
+                </div>
+                <div class="hero-meta">
+                    <div><strong>NIT:</strong> 901420476-2</div>
+                    <div><strong>Sede:</strong> Cali, Valle del Cauca</div>
+                    <div><strong>Cobertura:</strong> Todo el territorio nacional</div>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <span class="hero-card-badge">Servicio Destacado</span>
+                <h3>Oficial de Cumplimiento Remoto</h3>
+                <p>
+                    Dirección, administración y seguimiento integral de sistemas de prevención de riesgos y transparencia empresarial bajo modalidad externa especializada.
+                </p>
+                <div class="norm-tags">
+                    <span class="norm-tag">SAGRILAFT</span>
+                    <span class="norm-tag">SARLAFT</span>
+                    <span class="norm-tag">SICOF</span>
+                    <span class="norm-tag">PTEE</span>
+                </div>
+                <a href="tel:+573118250105" class="btn-primary" style="width: 100%;">
+                    Línea Directa: 311 825 0105
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Destacada: Oficial de Cumplimiento Remoto -->
+    <section id="oficial-cumplimiento" class="section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-kicker">Acompañamiento Externo Especializado</span>
+                <h2>Oficial de Cumplimiento Remoto</h2>
+                <p>
+                    Brindamos gestión integral y continua como Oficial de Cumplimiento externo para garantizar el cumplimiento normativo ante las superintendencias y entes de vigilancia en Colombia, optimizando costos operativos sin sacrificar rigor técnico.
+                </p>
+            </div>
+
+            <div class="compliance-banner">
+                <div>
+                    <h3>Cobertura Regulatoria Integral: <span>SAGRILAFT, SARLAFT, SICOF y PTEE</span></h3>
+                    <p>
+                        Asumimos el diseño, implementación, monitoreo y reporte periódico de los sistemas obligatorios de prevención de riesgos y ética corporativa, adaptados al sector económico y nivel de exposición de cada organización.
+                    </p>
+                    <div class="systems-strip">
+                        <span class="system-chip">SAGRILAFT</span>
+                        <span class="system-chip">SARLAFT</span>
+                        <span class="system-chip">SICOF</span>
+                        <span class="system-chip">PTEE</span>
+                    </div>
+                </div>
+
+                <div class="direct-call-box">
+                    <div class="direct-call-label">Asesoría Directa Oficialía de Cumplimiento</div>
+                    <a href="tel:+573118250105" class="direct-call-number">311 825 0105</a>
+                    <a href="https://wa.me/573118250105?text=Hola,%20me%20interesa%20el%20servicio%20de%20Oficial%20de%20Cumplimiento%20Remoto%20(SAGRILAFT%20/%20SARLAFT%20/%20SICOF%20/%20PTEE)." target="_blank" rel="noopener" class="btn-primary" style="width: 100%;">
+                        Solicitar Diagnóstico por WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="six-pillars-grid">
+                <div class="pillar-card">
+                    <div class="pillar-num">01</div>
+                    <h4>Implementación y Gestión SAGRILAFT, SARLAFT, SICOF y PTEE</h4>
+                    <p>
+                        Estructuración, puesta en marcha, actualización documental y administración permanente de los sistemas de autocontrol, gestión de riesgos y programas de transparencia empresarial.
+                    </p>
+                </div>
+
+                <div class="pillar-card">
+                    <div class="pillar-num">02</div>
+                    <h4>Gestión de Riesgos LA/FT/FPADM</h4>
+                    <p>
+                        Identificación, medición, segmentación, control y monitoreo de riesgos de Lavado de Activos, Financiación del Terrorismo y Proliferación de Armas de Destrucción Masiva, incluyendo matrices de riesgo y debida diligencia.
+                    </p>
+                </div>
+
+                <div class="pillar-card">
+                    <div class="pillar-num">03</div>
+                    <h4>Acompañamiento en Auditorías y Controles Internos</h4>
+                    <p>
+                        Evaluación periódica de la efectividad de los controles, preparación de informes para junta directiva, gestión de reportes ante la UIAF y atención de requerimientos de entes de control.
+                    </p>
+                </div>
+
+                <div class="pillar-card">
+                    <div class="pillar-num">04</div>
+                    <h4>Capacitación y Cultura Ética</h4>
+                    <p>
+                        Formación especializada y sensibilización continua para directivos, colaboradores y contrapartes en cultura de legalidad, prevención del fraude, anticorrupción y canales éticos.
+                    </p>
+                </div>
+
+                <div class="pillar-card">
+                    <div class="pillar-num">05</div>
+                    <h4>Diseño y Seguimiento de Planes de Acción</h4>
+                    <p>
+                        Formulación de planes de mejoramiento frente a hallazgos de auditoría o brechas normativas, con cronogramas, responsables e indicadores de cierre efectivo.
+                    </p>
+                </div>
+
+                <div class="pillar-card">
+                    <div class="pillar-num">06</div>
+                    <h4>Asesoría en Gobierno Corporativo y Buenas Prácticas</h4>
+                    <p>
+                        Fortalecimiento de la arquitectura de gobierno corporativo, políticas de integridad, códigos de conducta y estándares de transparencia organizacional.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Propuesta de Valor -->
+            <div class="value-grid">
+                <div class="value-card">
+                    <h3>Rigor Técnico y Normativo</h3>
+                    <p>
+                        Nuestros diagnósticos e intervenciones están estructurados bajo estándares internacionales de auditoría, las normas ISO 9001 y los requerimientos vigentes de los entes de control en Colombia (Supersociedades, Superfinanciera, Supersalud, UIAF).
+                    </p>
+                </div>
+                <div class="value-card accent">
+                    <h3>Enfoque Multidisciplinario y Preventivo</h3>
+                    <p>
+                        Contamos con un equipo de especialistas en administración, ingeniería de sistemas e ingeniería industrial con posgrados en Gerencia de Auditoría Interna y certificaciones internacionales FIU AMLCA e IRCA.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portafolio de Servicios Especializados -->
+    <section id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-kicker">Soluciones Corporativas</span>
+                <h2>Portafolio de Servicios Especializados</h2>
+                <p>
+                    Integramos auditoría, control interno, gestión de calidad y cumplimiento normativo para fortalecer la sostenibilidad de tu empresa.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Servicio 1 -->
+                <div class="service-card">
+                    <div class="service-top">
+                        <h3>Auditoría Gerencial e Informática</h3>
+                        <span class="badge">Eje Principal</span>
+                    </div>
+                    <div class="service-body">
+                        <p>Evaluación objetiva y sistemática de los procesos administrativos, operacionales e infraestructura tecnológica.</p>
+                        <ul>
+                            <li>Auditoría de sistemas de información y seguridad digital.</li>
+                            <li>Evaluación de controles de TI y riesgos tecnológicos.</li>
+                            <li>Revisión operacional y administrativa de procesos clave.</li>
+                            <li>Evaluación del cumplimiento de objetivos estratégicos.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="service-card">
+                    <div class="service-top">
+                        <h3>Sistemas de Riesgos (SARLAFT / SAGRILAFT / SICOF)</h3>
+                        <span class="badge">Cumplimiento</span>
+                    </div>
+                    <div class="service-body">
+                        <p>Diseño, implementación, evaluación y seguimiento de sistemas de prevención y administración de riesgos.</p>
+                        <ul>
+                            <li>Diseño de matrices de riesgo LA/FT/FPADM (SAGRILAFT/SARLAFT).</li>
+                            <li>Implementación y auditoría de sistemas SICOF, SIPLAFT, SIPLA y SARO.</li>
+                            <li>Capacitación técnica a personal operativo y oficialía de cumplimiento.</li>
+                            <li>Manuales de políticas y procedimientos de debida diligencia.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="service-card">
+                    <div class="service-top">
+                        <h3>Diagnóstico del SCI y Procedimientos</h3>
+                        <span class="badge">Control Interno</span>
+                    </div>
+                    <div class="service-body">
+                        <p>Análisis integral de la madurez del Sistema de Control Interno y mitigación de vulnerabilidades operativas.</p>
+                        <ul>
+                            <li>Diagnóstico del Sistema de Control Interno (SCI) bajo modelo COSO.</li>
+                            <li>Diseño y actualización de manuales de procedimientos y funciones.</li>
+                            <li>Levantamiento de papeles de trabajo y listas de chequeo.</li>
+                            <li>Formulación de planes de mejoramiento y seguimiento de hallazgos.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Servicio 4: Con Ilustración ISO 9001 -->
+                <div class="service-card">
+                    <div class="service-top">
+                        <h3>Sistemas de Gestión de Calidad (ISO 9001)</h3>
+                        <span class="badge">Calidad ISO</span>
+                    </div>
+                    <div class="service-visual" role="img" aria-label="Ilustración Sistemas de Gestión de Calidad ISO 9001">
+                        <svg viewBox="0 0 400 148" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="bgIso" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#0F172A"/>
+                                    <stop offset="100%" stop-color="#16293A"/>
+                                </linearGradient>
+                            </defs>
+                            <rect width="400" height="148" fill="url(#bgIso)"/>
+                            <!-- Cuadrícula sutil -->
+                            <g stroke="#334155" stroke-width="0.6" opacity="0.35">
+                                <line x1="0" y1="37" x2="400" y2="37"/>
+                                <line x1="0" y1="74" x2="400" y2="74"/>
+                                <line x1="0" y1="111" x2="400" y2="111"/>
+                                <line x1="100" y1="0" x2="100" y2="148"/>
+                                <line x1="200" y1="0" x2="200" y2="148"/>
+                                <line x1="300" y1="0" x2="300" y2="148"/>
+                            </g>
+                            <!-- Sello de Certificación ISO 9001 -->
+                            <g transform="translate(86, 72)">
+                                <circle cx="0" cy="0" r="44" fill="#10B981" fill-opacity="0.12"/>
+                                <circle cx="0" cy="0" r="34" fill="#0F172A" stroke="#10B981" stroke-width="3"/>
+                                <circle cx="0" cy="0" r="27" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3"/>
+                                <!-- Cintas del sello -->
+                                <path d="M-12 31 L-18 56 L-6 48 L2 56 L-2 33" fill="#10B981"/>
+                                <path d="M12 31 L18 56 L6 48 L-2 56 L2 33" fill="#059669"/>
+                                <!-- Check de calidad -->
+                                <path d="M-11 1 L-3 9 L13 -9" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </g>
+                            <!-- Panel KPI y Mejora Continua -->
+                            <g transform="translate(160, 26)">
+                                <rect x="0" y="0" width="212" height="96" rx="10" fill="#0F172A" fill-opacity="0.85" stroke="#334155" stroke-width="1.2"/>
+                                <text x="14" y="21" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="10.5" fill="#10B981" letter-spacing="0.6">NORMA ISO 9001</text>
+                                <text x="14" y="36" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="9.5" fill="#CBD5E1">Procesos • KPIs • Mejora Continua</text>
+                                <!-- Barras de desempeño -->
+                                <rect x="16" y="68" width="16" height="16" rx="3" fill="#0284C7"/>
+                                <rect x="40" y="58" width="16" height="26" rx="3" fill="#38BDF8"/>
+                                <rect x="64" y="48" width="16" height="36" rx="3" fill="#10B981"/>
+                                <!-- Flecha de tendencia -->
+                                <path d="M18 60 L44 49 L74 38" fill="none" stroke="#34D399" stroke-width="2.2" stroke-linecap="round"/>
+                                <polygon points="79,36 70,35 74,43" fill="#34D399"/>
+                                <!-- Ciclo PDCA -->
+                                <g transform="translate(152, 62)">
+                                    <circle cx="0" cy="0" r="20" fill="none" stroke="#10B981" stroke-width="2.5" stroke-dasharray="22 8"/>
+                                    <circle cx="0" cy="0" r="8" fill="#0284C7" fill-opacity="0.3" stroke="#38BDF8" stroke-width="1.5"/>
+                                    <text x="0" y="3" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="7" text-anchor="middle" fill="#FFFFFF">PHVA</text>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="service-body">
+                        <p>Estructuración e implementación de sistemas de gestión orientados a la satisfacción del cliente y la mejora continua.</p>
+                        <ul>
+                            <li>Diseño de mapas de procesos e indicadores de gestión (KPIs).</li>
+                            <li>Preparación y ejecución de auditorías internas de calidad ISO 9001.</li>
+                            <li>Estandarización documental y gestión del riesgo operacional.</li>
+                            <li>Acompañamiento en procesos de certificación institucional.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Servicio 5: Con Ilustración Protección de Datos -->
+                <div class="service-card">
+                    <div class="service-top">
+                        <h3>Protección de Datos Personales</h3>
+                        <span class="badge">Habeas Data</span>
+                    </div>
+                    <div class="service-visual" role="img" aria-label="Ilustración Cumplimiento Ley de Protección de Datos Personales">
+                        <svg viewBox="0 0 400 148" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="bgDatos" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#0F172A"/>
+                                    <stop offset="100%" stop-color="#132A3E"/>
+                                </linearGradient>
+                            </defs>
+                            <rect width="400" height="148" fill="url(#bgDatos)"/>
+                            <!-- Líneas de conexión digital -->
+                            <g stroke="#0284C7" stroke-width="1.2" opacity="0.45">
+                                <path d="M40 44 H110 L130 64 H180" fill="none"/>
+                                <path d="M40 104 H110 L130 84 H180" fill="none"/>
+                                <circle cx="40" cy="44" r="3" fill="#38BDF8"/>
+                                <circle cx="40" cy="104" r="3" fill="#10B981"/>
+                            </g>
+                            <!-- Bases de datos protegidas (RNBD) -->
+                            <g transform="translate(86, 74)">
+                                <rect x="-34" y="-34" width="68" height="18" rx="5" fill="#1E293B" stroke="#38BDF8" stroke-width="1.8"/>
+                                <circle cx="-22" cy="-25" r="2.5" fill="#10B981"/>
+                                <line x1="-12" y1="-25" x2="20" y2="-25" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+
+                                <rect x="-34" y="-9" width="68" height="18" rx="5" fill="#1E293B" stroke="#38BDF8" stroke-width="1.8"/>
+                                <circle cx="-22" cy="0" r="2.5" fill="#10B981"/>
+                                <line x1="-12" y1="0" x2="20" y2="0" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+
+                                <rect x="-34" y="16" width="68" height="18" rx="5" fill="#1E293B" stroke="#38BDF8" stroke-width="1.8"/>
+                                <circle cx="-22" cy="25" r="2.5" fill="#10B981"/>
+                                <line x1="-12" y1="25" x2="20" y2="25" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+                            </g>
+                            <!-- Escudo y Candado de Privacidad -->
+                            <g transform="translate(185, 74)">
+                                <path d="M0 -42 L34 -26 V4 C34 26 0 44 0 44 C0 44 -34 26 -34 4 V-26 Z" fill="#0F172A" stroke="#10B981" stroke-width="3"/>
+                                <!-- Candado -->
+                                <path d="M-9 -6 V-14 A9 9 0 0 1 9 -14 V-6" fill="none" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round"/>
+                                <rect x="-13" y="-6" width="26" height="20" rx="4" fill="#10B981"/>
+                                <circle cx="0" cy="2" r="2.5" fill="#0F172A"/>
+                                <line x1="0" y1="4" x2="0" y2="9" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+                            </g>
+                            <!-- Tarjeta normativa -->
+                            <g transform="translate(242, 34)">
+                                <rect x="0" y="0" width="134" height="80" rx="10" fill="#0F172A" fill-opacity="0.85" stroke="#334155" stroke-width="1.2"/>
+                                <text x="12" y="23" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="10.5" fill="#38BDF8">LEY 1581 / 2012</text>
+                                <text x="12" y="40" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="9.5" fill="#FFFFFF">Habeas Data &amp; RNBD</text>
+                                <rect x="12" y="51" width="108" height="18" rx="4" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-width="1"/>
+                                <text x="66" y="63" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="8.5" text-anchor="middle" fill="#10B981">CUSTODIA SEGURA</text>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="service-body">
+                        <p>Asesoría especializada para garantizar el tratamiento legal, ético y seguro de los datos personales.</p>
+                        <ul>
+                            <li>Diagnóstico de cumplimiento de la Ley 1581 de 2012 y regulación vigente.</li>
+                            <li>Elaboración de políticas de tratamiento de datos y avisos de privacidad.</li>
+                            <li>Implementación del Registro Nacional de Bases de Datos (RNBD).</li>
+                            <li>Auditoría de seguridad y privacidad en la custodia de datos.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Servicio 6: Con Ilustración Programas de Ética y Anticorrupción -->
+                <div class="service-card">
+                    <div class="service-top">
+                        <h3>Programas de Ética y Anticorrupción (PTEE)</h3>
+                        <span class="badge">Integridad</span>
+                    </div>
+                    <div class="service-visual" role="img" aria-label="Ilustración Programas de Ética y Anticorrupción PTEE">
+                        <svg viewBox="0 0 400 148" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="bgEtica" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#0F172A"/>
+                                    <stop offset="100%" stop-color="#122B29"/>
+                                </linearGradient>
+                            </defs>
+                            <rect width="400" height="148" fill="url(#bgEtica)"/>
+                            <!-- Balanza de Integridad y Transparencia -->
+                            <g transform="translate(96, 76)">
+                                <circle cx="0" cy="-2" r="46" fill="#10B981" fill-opacity="0.1"/>
+                                <!-- Base y mástil -->
+                                <rect x="-24" y="34" width="48" height="6" rx="3" fill="#10B981"/>
+                                <rect x="-3" y="-32" width="6" height="66" rx="3" fill="#E2E8F0"/>
+                                <circle cx="0" cy="-34" r="5" fill="#10B981"/>
+                                <!-- Brazo horizontal -->
+                                <line x1="-34" y1="-22" x2="34" y2="-22" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+                                <!-- Platillo izquierdo -->
+                                <path d="M-34 -22 L-44 2 H-24 Z" fill="none" stroke="#94A3B8" stroke-width="1.3"/>
+                                <path d="M-46 2 Q-34 11 -22 2 Z" fill="#10B981"/>
+                                <!-- Platillo derecho -->
+                                <path d="M34 -22 L24 2 H44 Z" fill="none" stroke="#94A3B8" stroke-width="1.3"/>
+                                <path d="M22 2 Q34 11 46 2 Z" fill="#10B981"/>
+                            </g>
+                            <!-- Código de Ética y Canal Ético -->
+                            <g transform="translate(168, 26)">
+                                <rect x="0" y="0" width="204" height="96" rx="10" fill="#0F172A" fill-opacity="0.85" stroke="#334155" stroke-width="1.2"/>
+                                <text x="14" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="10.5" fill="#10B981" letter-spacing="0.5">PROGRAMA PTEE</text>
+                                <text x="14" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="9.5" fill="#FFFFFF">Transparencia y Anticorrupción</text>
+                                <!-- Ítem 1 -->
+                                <circle cx="20" cy="56" r="4" fill="#10B981"/>
+                                <text x="30" y="59" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="8.8" fill="#CBD5E1">Código de Ética y Conducta</text>
+                                <!-- Ítem 2 -->
+                                <circle cx="20" cy="75" r="4" fill="#38BDF8"/>
+                                <text x="30" y="78" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="8.8" fill="#CBD5E1">Canal Ético y Prevención Fraude</text>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="service-body">
+                        <p>Mecanismos de transparencia e integridad para prevenir conductas fraudulentas, soborno y corrupción.</p>
+                        <ul>
+                            <li>Diseño e implementación de Programas de Transparencia y Ética Empresarial (PTEE).</li>
+                            <li>Elaboración de Códigos de Ética y Conducta Organizacional.</li>
+                            <li>Configuración de Canales Éticos y líneas de denuncia confidenciales.</li>
+                            <li>Planes de capacitación en integridad y prevención del fraude.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metodología -->
+    <section id="metodologia" class="section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-kicker">Proceso Estructurado</span>
+                <h2>Metodología de Consultoría e Intervención</h2>
+                <p>
+                    Aplicamos un ciclo de trabajo riguroso y transparente que garantiza resultados medibles desde el diagnóstico inicial hasta el cierre de planes de acción.
+                </p>
+            </div>
+
+            <div class="method-grid">
+                <div class="method-card">
+                    <span class="method-step">FASE 01</span>
+                    <h3>Diagnóstico Inicial y Levantamiento</h3>
+                    <p>Revisión documental, entrevistas con líderes de área, evaluación de riesgos aparentes y levantamiento de la línea base de control.</p>
+                </div>
+
+                <div class="method-card">
+                    <span class="method-step">FASE 02</span>
+                    <h3>Planeación Estratégica</h3>
+                    <p>Diseño del programa de trabajo, definición del alcance de la auditoría o consultoría, asignación de especialistas y cronograma.</p>
+                </div>
+
+                <div class="method-card">
+                    <span class="method-step">FASE 03</span>
+                    <h3>Ejecución y Pruebas de Control</h3>
+                    <p>Aplicación de pruebas sustantivas y de cumplimiento, revisión de papeles de trabajo, auditoría de sistemas e identificación de hallazgos.</p>
+                </div>
+
+                <div class="method-card">
+                    <span class="method-step">FASE 04</span>
+                    <h3>Informe Gerencial y Plan de Acción</h3>
+                    <p>Presentación del informe final con matriz de hallazgos, recomendaciones de mejora, plan de acción y acompañamiento en implementación.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipo Directivo -->
+    <section id="equipo">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-kicker">Talento Especializado</span>
+                <h2>Equipo Directivo y Consultores Especialistas</h2>
+                <p>
+                    Profesionales con formación de posgrado en Gerencia de Auditoría Interna y certificaciones nacionales e internacionales.
+                </p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <h3>Guillermo de Jesús Álvarez Díaz</h3>
+                    <div class="team-role">Especialista en Gerencia de Auditoría Interna</div>
+                    <ul>
+                        <li>Administrador de Empresas (Universidad del Valle).</li>
+                        <li>Especialista en Gerencia de Auditoría Interna (Universidad Santiago de Cali).</li>
+                        <li>Certificación FIU en Anti-Money Laundering Certified Associate (AMLCA).</li>
+                        <li>Certificado por ICONTEC como Auditor Líder IRCA.</li>
+                    </ul>
+                </div>
+
+                <div class="team-card">
+                    <h3>Rafael Antonio Arango Victoria</h3>
+                    <div class="team-role">Especialista en Gerencia de Auditoría Interna &amp; Representante Legal</div>
+                    <ul>
+                        <li>Ingeniero de Sistemas (Institución Universitaria Antonio José Camacho).</li>
+                        <li>Tecnólogo en Sistemas de Información (Universidad del Valle).</li>
+                        <li>Tecnólogo en Redes de Computadores (SENA).</li>
+                        <li>Especialista en Gerencia de Auditoría Interna (Universidad Santiago de Cali).</li>
+                        <li>Trayectoria en logística, sistemas de información y coordinación de proyectos.</li>
+                    </ul>
+                </div>
+
+                <div class="team-card">
+                    <h3>Eddie Eric Posada Herrera</h3>
+                    <div class="team-role">Especialista en Gerencia de Auditoría Interna</div>
+                    <ul>
+                        <li>Ingeniero Industrial (Politécnico Grancolombiano).</li>
+                        <li>Tecnólogo en Gestión de Producción Industrial (SENA).</li>
+                        <li>Especialista en Gerencia de Auditoría Interna (Universidad Santiago de Cali).</li>
+                        <li>Experiencia en sistemas de gestión de calidad, análisis estadístico de datos y control operacional.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <footer id="contacto" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Hablemos sobre el <span>cumplimiento y control</span> de tu empresa</h2>
+                    <p>
+                        Contáctanos para agendar una sesión de diagnóstico inicial o solicitar una propuesta de servicios de Oficial de Cumplimiento Remoto, auditoría interna o consultoría especializada.
+                    </p>
+
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <strong>Razón Social &amp; NIT</strong>
+                            Asesorías y Consultorías Integrales de Occidente S.A.S. — NIT: 901420476-2
+                        </div>
+                        <div class="contact-item">
+                            <strong>Línea Directa Oficial de Cumplimiento Remoto</strong>
+                            <a href="tel:+573118250105" style="color: #10B981; font-weight: 800;">311 825 0105</a> (Llamadas y WhatsApp)
+                        </div>
+                        <div class="contact-item">
+                            <strong>Líneas Institucionales de Atención</strong>
+                            318 716 0229 / 318 730 8815 / 300 721 2874
+                        </div>
+                        <div class="contact-item">
+                            <strong>Correo Electrónico Corporativo</strong>
+                            <a href="mailto:ayc.integralesdeoccidente@gmail.com">ayc.integralesdeoccidente@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Ubicación &amp; Cobertura</strong>
+                            Cali – Valle del Cauca, Colombia | Cobertura a Nivel Nacional
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <h3>Solicitar Asesoría Personalizada</h3>
+                    <form id="contactForm" onsubmit="enviarWhatsApp(event)">
+                        <div class="form-group">
+                            <label for="nombre">Nombre o Empresa</label>
+                            <input type="text" id="nombre" required placeholder="Ej. Constructora del Valle S.A.S.">
+                        </div>
+                        <div class="form-group">
+                            <label for="servicio">Servicio de Interés</label>
+                            <select id="servicio">
+                                <option value="Oficial de Cumplimiento Remoto (SAGRILAFT / SARLAFT / SICOF / PTEE)">Oficial de Cumplimiento Remoto (SAGRILAFT / SARLAFT / SICOF / PTEE)</option>
+                                <option value="Auditoría Gerencial e Informática">Auditoría Gerencial e Informática</option>
+                                <option value="Diagnóstico del Sistema de Control Interno (SCI)">Diagnóstico del Sistema de Control Interno (SCI)</option>
+                                <option value="Sistemas de Gestión de Calidad (ISO 9001)">Sistemas de Gestión de Calidad (ISO 9001)</option>
+                                <option value="Protección de Datos Personales (Habeas Data)">Protección de Datos Personales (Habeas Data)</option>
+                                <option value="Programas de Ética y Anticorrupción (PTEE)">Programas de Ética y Anticorrupción (PTEE)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje o Requerimiento</label>
+                            <textarea id="mensaje" rows="3" required placeholder="Cuéntanos brevemente qué necesita tu organización..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%;">
+                            Enviar Solicitud por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>© 2026 Asesorías y Consultorías Integrales de Occidente S.A.S. (AyC). Todos los derechos reservados.</div>
+                <div>Sitio Web Oficial: https://rafarangov.github.io/ayc-web/</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function enviarWhatsApp(e) {
+            e.preventDefault();
+            const nombre = document.getElementById('nombre').value.trim();
+            const servicio = document.getElementById('servicio').value;
+            const mensaje = document.getElementById('mensaje').value.trim();
+            const texto = `Hola AyC S.A.S., soy *${nombre}*. Me interesa solicitar información sobre: *${servicio}*.%0A%0ADetalle: ${encodeURIComponent(mensaje)}`;
+            window.open(`https://wa.me/573118250105?text=${texto}`, '_blank');
+        }
+    </script>
+</body>
+</html>
